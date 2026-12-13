@@ -4,221 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "40a4bdfdf09164a8",
+        "id": "25ac8d00e9981a10",
         "type": "tabs",
         "children": [
           {
-            "id": "7bf5c527585272f0",
+            "id": "129a45f7b036cced",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "transcript/10.md",
+                "file": "note/L10 - Dynamic Present Value.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10"
+              "title": "L10 - Dynamic Present Value"
             }
           },
           {
-            "id": "6b5e29d07adac146",
+            "id": "853cff2164f8a9c9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "transcript/11.md",
+                "file": "L14 Quantifying Uncertainty and Risk.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "11"
-            }
-          },
-          {
-            "id": "a2777262383f6528",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/13.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "13"
-            }
-          },
-          {
-            "id": "b96529c64f906cf0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/14.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "14"
-            }
-          },
-          {
-            "id": "f15af8b517a23e6a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/15.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "15"
-            }
-          },
-          {
-            "id": "f55a42879075ed00",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/17.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "17"
-            }
-          },
-          {
-            "id": "31ee57a5bd9a4d39",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/22.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "22"
-            }
-          },
-          {
-            "id": "16a26afe0e577e38",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/23.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "23"
-            }
-          },
-          {
-            "id": "c9fd5f6b0f28625a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/24.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "24"
-            }
-          },
-          {
-            "id": "42f916d1ed065572",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/25.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "25"
-            }
-          },
-          {
-            "id": "6768fd753128020c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/26.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "26"
-            }
-          },
-          {
-            "id": "c703dbb74171046e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/01.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "01"
-            }
-          },
-          {
-            "id": "280db15627a26386",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/20.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "20"
-            }
-          },
-          {
-            "id": "948db06bcfc00bcc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/21.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "21"
-            }
-          },
-          {
-            "id": "e4b298b21461267a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transcript/13.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "13"
+              "title": "L14 Quantifying Uncertainty and Risk"
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -385,44 +203,45 @@
       "bases:新建数据库": false
     }
   },
-  "active": "a93e0ce028b9c399",
+  "active": "853cff2164f8a9c9",
   "lastOpenFiles": [
-    "transcript/02.md",
+    "note/L10 - Dynamic Present Value.md",
+    "transcript/14.md",
+    "L14 Quantifying Uncertainty and Risk.md",
+    "transcript/13.md",
     "transcript/12.md",
     "transcript/11.md",
-    "transcript/26.md",
-    "transcript/25.md",
-    "transcript/24.md",
-    "transcript/23.md",
-    "transcript/22.md",
-    "transcript/21.md",
-    "transcript/20.md",
-    "transcript/19.md",
-    "transcript/17.md",
-    "transcript/18.md",
-    "transcript/16.md",
-    "transcript/01.md",
-    "transcript/15.md",
-    "transcript/14.md",
-    "transcript/13.md",
-    "transcript/10.md",
-    "note/L6 Irving Fisher's Impatience Theory of Interest.md",
-    "note/L5 Present Value Prices and the Real Rate of Interest.md",
-    "transcript/06.md",
-    "transcript/05.md",
-    "econ251 学习记录.md",
-    "note/L4 Efficiency, Assets, and Time.md",
-    "note/L3 compete.md",
-    "note",
-    "mit18642/note",
-    "book/One Up On Wall Street_ How To Use What You Already Know To Make Money In The Market.pdf",
-    "book/Mastering the Market Cycle - Howard Marks.pdf",
-    "transcript",
-    "新建文件夹",
+    "note/L9 Yield Curve Arbitrage.md",
+    "note/L8  How a Long-Lived Institution Figures an Annual Budget; Yield.md",
+    "book/README.md.tmp.17432.7cbac72dbb68",
+    "book/其他/Scott Adams - How to Fail at Almost Everything and Still Win Big - Kind of the Story of My Life.epub",
+    "book/其他/Robert Anton Wilson - Prometheus Rising.mobi",
+    "book/决策与思维/Morgan Housel - The Psychology of Money.mobi",
+    "book/决策与思维/Annie Duke - Thinking in Bets - Making Smarter Decisions When You Don't Have All the Facts.epub",
+    "book/金融基础/Mihir Desai - How Finance Works - The HBR Guide to Thinking Smart about the Numbers.pdf",
+    "book/金融基础/Mihir Desai - How Finance Works - The HBR Guide to Thinking Smart about the Numbers.epub",
+    "book/金融基础/David G. Luenberger - Investment Science.pdf",
+    "book/投资经典/Charles T. Munger - Poor Charlie's Almanack - The Wit and Wisdom of Charles T. Munger.epub",
+    "book/投资经典/Peter Lynch - One Up On Wall Street - How to Use What You Already Know to Make Money in the Market.pdf",
+    "book/README.md",
+    "transcript_md/13.md",
+    "transcript_md/12.md",
+    "transcript_md/11.md",
+    "transcript_md/10.md",
+    "transcript_md/09.md",
+    "transcript_md/08.md",
+    "transcript_md/07.md",
+    "transcript_md/06.md",
+    "transcript_md/05.md",
+    "transcript_md/04.md",
+    "transcript_md/03.md",
+    "transcript_md/02.md",
+    "transcript_md/01.md",
+    "transcript_md/25.md",
+    "transcript_md/24.md",
+    "transcript_md/23.md",
+    "transcript_md/22.md",
     "未命名.canvas",
-    "Mastering the Market Cycle - Howard Marks.pdf",
-    "One Up On Wall Street_ How To Use What You Already Know To Make Money In The Market.pdf",
-    "未命名 1.canvas",
-    "未命名.base"
+    "未命名 1.canvas"
   ]
 }
